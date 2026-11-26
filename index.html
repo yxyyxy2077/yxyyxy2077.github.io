@@ -3,68 +3,83 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>线上网页展示页</title>
+  <title>我的日记本</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
       background: #0f172a;
       color: #f8fafc;
-      line-height: 1.6;
+      line-height: 1.75;
       padding: 40px 20px;
     }
     .container {
       max-width: 720px;
       margin: 0 auto;
+    }
+    .header {
+      margin-bottom: 28px;
+    }
+    .header h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+    .header p {
+      color: #94a3b8;
+      font-size: 14px;
+    }
+    .diary-list {
+      display: grid;
+      gap: 18px;
+    }
+    .diary-card {
       background: #1e293b;
       border: 1px solid #334155;
       border-radius: 16px;
-      padding: 36px 28px;
+      padding: 24px;
     }
-    .badge {
+    .diary-date {
       display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
-      color: #38bdf8;
       font-size: 13px;
-      padding: 4px 12px;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      padding: 3px 10px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
-    h1 { font-size: 28px; margin-bottom: 12px; }
-    p.lead { color: #cbd5e1; margin-bottom: 24px; }
-    .cards { display: grid; gap: 14px; margin-bottom: 28px; }
-    .card {
-      background: #0f172a;
-      border: 1px solid #334155;
-      border-radius: 12px;
-      padding: 16px 18px;
+    .diary-title {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #f8fafc;
     }
-    .card h2 { font-size: 17px; color: #38bdf8; margin-bottom: 6px; }
-    .card p { font-size: 14px; color: #94a3b8; }
-    .footer {
-      border-top: 1px solid #334155;
-      padding-top: 18px;
-      font-size: 14px;
-      color: #94a3b8;
+    .diary-content p {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .diary-content p:last-child {
+      margin-bottom: 0;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <span class="badge">已上线 · 公开访问</span>
-    <h1>我的线上网页展示页</h1>
-    <p class="lead">简洁单页展示、内容排版与远程线上协作，随时随地用浏览器打开。</p>
-    <div class="cards">
-      <div class="card">
-        <h2>单页网站与展示页</h2>
-        <p>适合个人主页、说明页与项目展示，支持手机、平板和电脑浏览器直接访问。</p>
-      </div>
-      <div class="card">
-        <h2>内容修改与更新</h2>
-        <p>可随时调整文字与板块内容，保存后自动更新在线页面。</p>
-      </div>
+    <div class="header">
+      <h1>我的日记本</h1>
+      <p>不用发朋友圈，写给自己看的随手记录。</p>
     </div>
-    <div class="footer">欢迎通过对应渠道联系沟通具体需求。</div>
+
+    <div class="diary-list">
+      <!-- 最新日记放最上面：每次写新日记，复制下面一整块 <article class="diary-card">...</article> 粘贴到这里 -->
+      <article class="diary-card">
+        <span class="diary-date">2026-11-26 · 周四</span>
+        <h2 class="diary-title">有了自己的小角落</h2>
+        <div class="diary-content">
+          <p>今天把自己的网页搭起来了，虽然没什么人会特意来看，但终于有一个不用发朋友圈也能随便写字的地方。</p>
+          <p>以后想记点什么、发点牢骚或者留几句心情，直接来这里写就好。</p>
+        </div>
+      </article>
+    </div>
   </div>
 </body>
 </html>
